@@ -5,6 +5,13 @@ DevOps Lesson 3 practice — AdminAgent hospital admin login page.
 The `login.html` design is a Django template, so this repo now includes a minimal
 Django project that renders it with all static assets working.
 
+## Member information
+
+- CHAN CHAKRIYA (Leader)
+- YEAN RATH (member)
+- CHIN LEE FONG (member)
+- THAN DAVY (member)
+
 ## Run
 
 ```bash
